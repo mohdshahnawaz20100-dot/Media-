@@ -1,5 +1,8 @@
-Flask>=3.0,<4
-flask-cors>=4.0,<6
-yt-dlp>=2025.1.15
-gunicorn>=22,<24
-python-telegram-bot>=21.10,<23
+flask
+flask-cors
+requests
+beautifulsoup4
+user-agent
+yt-dlp
+gunicorn
+python-telegram-bot>=21,<23
